@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your IT Team — Managed IT, Cybersecurity &amp; Microsoft 365 Support</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Your IT Team home">
+        <svg class="brand-mark" width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="38" height="38" rx="10" fill="#558BC3" fill-opacity="0.12" />
+          <path d="M11 13.5C11 11.567 12.567 10 14.5 10H23.5C25.433 10 27 11.567 27 13.5V19.5C27 23.6421 23.6421 27 19.5 27H18.5C14.3579 27 11 23.6421 11 19.5V13.5Z" fill="#558BC3" />
+          <path d="M16 18.2L18.4 20.6L22.8 15.8" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="28.5" cy="9.5" r="4.5" fill="#CA2128" stroke="#FFFFFF" stroke-width="2" />
+        </svg>
+        <span class="brand-wordmark">
+          <span class="brand-name" data-i18n="brand.name">Your IT Team</span>
+          <span class="brand-tagline" data-i18n="brand.tagline">Managed IT &amp; Security</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#services" data-i18n="nav.services">Services</a>
+        <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Switch language">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M2 12h20"></path>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span id="lang-toggle-label">FR</span>
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" data-open-booking data-i18n="cta.book">
+          Book a 15-minute call
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">Managed IT for teams of 10 to 50 employees</span>
+          </div>
+
+          <h1 data-i18n-html="hero.headline">
+            IT support from people who <span class="headline-accent">know your business</span><span class="brand-period">.</span>
+          </h1>
+
+          <p class="hero-intro" data-i18n="hero.intro">
+            We help small businesses manage their computers, protect their systems, and get more out of Microsoft 365.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary btn-lg" data-open-booking>
+              <span data-i18n="cta.book">Book a 15-minute call</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </button>
+            <a href="#pricing" class="btn btn-secondary btn-lg" data-i18n="cta.pricing">See pricing</a>
+          </div>
+
+          <ul class="hero-reassurance" aria-label="Key assurances">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="hero.check1">No pressure or sales script</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="hero.check2">Clear monthly pricing</span>
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="hero.check3">Support in English &amp; French</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-backdrop" aria-hidden="true"></div>
+          <figure class="hero-photo-frame">
+            <img
+              src="assets/hero-team.jpg"
+              alt="An approachable IT specialist reviewing a laptop with a small business operations manager in a bright modern office"
+            />
+          </figure>
+
+          <div class="float-card float-card-top">
+            <span class="float-dot" aria-hidden="true"></span>
+            <div>
+              <strong data-i18n="hero.cardTopTitle">Proactive care</strong>
+              <span data-i18n="hero.cardTopSub">Security &amp; Microsoft 365</span>
+            </div>
+          </div>
+
+          <div class="float-card float-card-bottom">
+            <div class="float-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <div>
+              <strong data-i18n="hero.cardBottomTitle">Dedicated small team</strong>
+              <span data-i18n="hero.cardBottomSub">Same familiar people every call</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust / Fit Strip -->
+    <section class="fit-strip" aria-label="Who we help">
+      <div class="container fit-inner">
+        <div class="fit-label">
+          <span class="fit-kicker" data-i18n="fit.kicker">Built for businesses like yours</span>
+          <strong data-i18n="fit.title">10–50 employee teams</strong>
+        </div>
+        <div class="fit-divider" aria-hidden="true"></div>
+        <div class="fit-items">
+          <div class="fit-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+            <span data-i18n="fit.item1">Offices &amp; professional services</span>
+          </div>
+          <div class="fit-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path></svg>
+            <span data-i18n="fit.item2">Manufacturing &amp; distribution</span>
+          </div>
+          <div class="fit-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <span data-i18n="fit.item3">Ongoing managed protection</span>
+          </div>
+          <div class="fit-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            <span data-i18n="fit.item4">Bilingual EN &amp; FR helpdesk</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section-white" id="services">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">
+            <span class="eyebrow-bar" aria-hidden="true"></span>
+            <span data-i18n="services.eyebrow">What we take care of</span>
+          </div>
+          <h2 data-i18n="services.title">Reliable support for the technology your team uses every day.</h2>
+          <p class="section-sub" data-i18n="services.sub">
+            One approachable partner to keep your devices running, your data protected, and your cloud tools organized.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Card 1 -->
+          <article class="service-card">
+            <div class="service-icon icon-blue" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 18v-6a9 9 0 0 1 18 0v6"></path>
+                <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="services.card1.title">Day-to-day IT support</h3>
+            <p class="service-desc" data-i18n="services.card1.desc">
+              Friendly, responsive help when something slows your team down — paired with regular upkeep so issues happen less often.
+            </p>
+            <ul class="service-list">
+              <li data-i18n="services.card1.b1">Fast remote &amp; on-site helpdesk</li>
+              <li data-i18n="services.card1.b2">Computers, printers, Wi-Fi &amp; network care</li>
+              <li data-i18n="services.card1.b3">Smooth new-hire setup &amp; offboarding</li>
+            </ul>
+            <a href="#pricing" class="card-link">
+              <span data-i18n="services.card1.link">Included in monthly plans</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </a>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="service-card service-card-accent">
+            <div class="service-icon icon-red" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="m9 12 2 2 4-4"></path>
+              </svg>
+            </div>
+            <h3 data-i18n="services.card2.title">Cybersecurity</h3>
+            <p class="service-desc" data-i18n="services.card2.desc">
+              Practical layers of protection against phishing, ransomware, and downtime — designed for small teams without slowing work.
+            </p>
+            <ul class="service-list">
+              <li data-i18n="services.card2.b1">Endpoint protection &amp; security patching</li>
+              <li data-i18n="services.card2.b2">MFA, email &amp; phishing safeguards</li>
+              <li data-i18n="services.card2.b3">Monitored backups &amp; recovery checks</li>
+            </ul>
+            <a href="#pricing" class="card-link">
+              <span data-i18n="services.card2.link">See security coverage</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </a>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="service-card">
+            <div class="service-icon icon-navy" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="8" height="8" rx="1.5"></rect>
+                <rect x="13" y="3" width="8" height="8" rx="1.5"></rect>
+                <rect x="3" y="13" width="8" height="8" rx="1.5"></rect>
+                <rect x="13" y="13" width="8" height="8" rx="1.5"></rect>
+              </svg>
+            </div>
+            <h3 data-i18n="services.card3.title">Microsoft 365</h3>
+            <p class="service-desc" data-i18n="services.card3.desc">
+              Get more value from the tools you already pay for — cleanly configured, backed up, and easy for your staff to use.
+            </p>
+            <ul class="service-list">
+              <li data-i18n="services.card3.b1">Outlook, Teams &amp; SharePoint setup</li>
+              <li data-i18n="services.card3.b2">User permissions &amp; license cleanup</li>
+              <li data-i18n="services.card3.b3">Cloud backup &amp; everyday guidance</li>
+            </ul>
+            <a href="#pricing" class="card-link">
+              <span data-i18n="services.card3.link">Optimize your 365 setup</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </a>
+          </article>
+        </div>
+
+        <div class="services-note">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+          <span data-i18n="services.note">
+            Every plan brings IT support, cybersecurity, and Microsoft 365 together under one accountable team — no finger-pointing between vendors.
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manufacturing & Distribution Section -->
+    <section class="section section-tint" id="manufacturing">
+      <div class="container split-grid">
+        <div class="split-media">
+          <div class="media-accent-panel" aria-hidden="true"></div>
+          <figure class="editorial-photo">
+            <img
+              src="assets/manufacturing-support.jpg"
+              alt="IT technician and operations supervisor checking a rugged tablet together in a clean modern warehouse and fulfillment facility"
+            />
+          </figure>
+          <div class="media-caption-chip">
+            <span class="chip-dot" aria-hidden="true"></span>
+            <span data-i18n="mfg.chip">Office · Warehouse · Production floor</span>
+          </div>
+        </div>
+
+        <div class="split-content">
+          <div class="eyebrow">
+            <span class="eyebrow-bar eyebrow-bar-red" aria-hidden="true"></span>
+            <span data-i18n="mfg.eyebrow">Industry highlight</span>
+          </div>
+          <h2 data-i18n="mfg.title">Practical IT support for manufacturing and distribution.</h2>
+          <p class="lead-copy" data-i18n="mfg.lead">
+            Keep your office, warehouse, and production teams connected and supported.
+          </p>
+          <p class="body-copy" data-i18n="mfg.body">
+            When floor Wi-Fi drops, a label printer stalls, or a shared workstation goes down, shipments wait. We help operations managers keep both the front office and the shop floor running reliably.
+          </p>
+
+          <ul class="check-list">
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </span>
+              <span data-i18n="mfg.b1">Dependable Wi-Fi across offices, docks, and production spaces</span>
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </span>
+              <span data-i18n="mfg.b2">Support for rugged devices, barcode scanners, and label printers</span>
+            </li>
+            <li>
+              <span class="check-icon" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              </span>
+              <span data-i18n="mfg.b3">Secure connections between your office software and warehouse floor</span>
+            </li>
+          </ul>
+
+          <div class="inclusive-callout">
+            <strong data-i18n="mfg.otherTitle">Not in manufacturing?</strong>
+            <span data-i18n="mfg.otherBody">
+              We provide the same dependable support to professional offices, clinics, nonprofits, and growing local businesses of 10 to 50 people.
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Approachable Team / About Section -->
+    <section class="section section-white" id="about">
+      <div class="container split-grid split-reverse">
+        <div class="split-content">
+          <div class="eyebrow">
+            <span class="eyebrow-bar" aria-hidden="true"></span>
+            <span data-i18n="about.eyebrow">Why teams stay with us</span>
+          </div>
+          <h2 data-i18n="about.title">Support from a small team that knows your setup.</h2>
+          <p class="body-copy" data-i18n="about.body">
+            Most small business owners don’t want a giant call centre or a revolving door of strangers. We stay personal, organized, and easy to reach — so IT feels calm and predictable.
+          </p>
+
+          <div class="pillars">
+            <div class="pillar-row">
+              <div class="pillar-badge" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div>
+                <h3 data-i18n="about.p1.title">Direct access to real people</h3>
+                <p data-i18n="about.p1.desc">Speak with technicians who recognize your name, office layout, and priorities.</p>
+              </div>
+            </div>
+
+            <div class="pillar-row">
+              <div class="pillar-badge" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+              </div>
+              <div>
+                <h3 data-i18n="about.p2.title">Plain-language guidance</h3>
+                <p data-i18n="about.p2.desc">Honest advice tied to budgets and business needs — never confusing tech jargon.</p>
+              </div>
+            </div>
+
+            <div class="pillar-row">
+              <div class="pillar-badge" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+              </div>
+              <div>
+                <h3 data-i18n="about.p3.title">Documented from day one</h3>
+                <p data-i18n="about.p3.desc">Every workstation, license, and backup is cleanly tracked so nothing falls through the cracks.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="split-media">
+          <figure class="editorial-photo">
+            <img
+              src="assets/about-team.jpg"
+              alt="Three friendly IT support specialists smiling and collaborating together around laptops at a bright wooden office table"
+            />
+          </figure>
+          <blockquote class="testimonial-card">
+            <p data-i18n="about.quote">
+              “They know both our office team and our warehouse setup. Things get fixed quickly, and we always understand what we’re paying for.”
+            </p>
+            <footer>
+              <strong data-i18n="about.quoteAuthor">Operations Manager</strong>
+              <span data-i18n="about.quoteRole">Sample testimonial · 32-person distribution team</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- How to Get Started -->
+    <section class="section section-tint section-compact" id="how-it-works">
+      <div class="container">
+        <div class="section-header section-header-center">
+          <div class="eyebrow">
+            <span class="eyebrow-bar" aria-hidden="true"></span>
+            <span data-i18n="steps.eyebrow">How to get started</span>
+          </div>
+          <h2 data-i18n="steps.title">Three simple steps to calmer IT.</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num step-num-blue">01</span>
+            <h3 data-i18n="steps.s1.title">Book a 15-minute call</h3>
+            <p data-i18n="steps.s1.desc">Share your team size, tools, and what’s currently slowing you down or causing headaches.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num step-num-sky">02</span>
+            <h3 data-i18n="steps.s2.title">Get a clear monthly plan</h3>
+            <p data-i18n="steps.s2.desc">We review your setup and walk through straightforward options tailored to your business.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num step-num-navy">03</span>
+            <h3 data-i18n="steps.s3.title">We handle the rest</h3>
+            <p data-i18n="steps.s3.desc">We document your environment and transition your team smoothly with minimal disruption.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section section-white" id="pricing">
+      <div class="container">
+        <div class="pricing-panel">
+          <div class="pricing-copy">
+            <div class="eyebrow">
+              <span class="eyebrow-bar eyebrow-bar-red" aria-hidden="true"></span>
+              <span data-i18n="pricing.eyebrow">Simple monthly plans</span>
+            </div>
+            <h2 data-i18n="pricing.title">Straightforward monthly IT support.</h2>
+            <p class="body-copy" data-i18n="pricing.body">
+              See what’s included and how we build a plan around your business.
+            </p>
+
+            <ul class="check-list">
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <span data-i18n="pricing.b1">Clear per-user monthly structure</span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <span data-i18n="pricing.b2">No surprise invoices for routine support</span>
+              </li>
+              <li>
+                <span class="check-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                </span>
+                <span data-i18n="pricing.b3">Flexible as your headcount grows or shifts</span>
+              </li>
+            </ul>
+
+            <div class="pricing-actions">
+              <a href="#pricing-preview" class="btn btn-secondary btn-lg" data-open-pricing-note data-i18n="cta.pricing">See pricing</a>
+              <button type="button" class="text-link" data-open-booking>
+                <span data-i18n="pricing.askQuote">Or book a quick call for a custom quote</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="pricing-preview" id="pricing-preview">
+            <div class="plan-card">
+              <div class="plan-head">
+                <div>
+                  <span class="plan-tier" data-i18n="pricing.p1.tier">Essential Care</span>
+                  <h3 data-i18n="pricing.p1.title">Managed IT &amp; Helpdesk</h3>
+                </div>
+                <span class="plan-tag" data-i18n="pricing.p1.tag">Small offices</span>
+              </div>
+              <p data-i18n="pricing.p1.desc">
+                Day-to-day helpdesk, monitoring, patching, Microsoft 365 user management, and core device protection.
+              </p>
+              <div class="plan-meta">
+                <span data-i18n="pricing.custom">Custom monthly quote · Per user</span>
+              </div>
+            </div>
+
+            <div class="plan-card plan-card-featured">
+              <div class="plan-head">
+                <div>
+                  <span class="plan-tier plan-tier-accent" data-i18n="pricing.p2.tier">Complete Coverage</span>
+                  <h3 data-i18n="pricing.p2.title">IT, Security &amp; Microsoft 365</h3>
+                </div>
+                <span class="plan-tag plan-tag-red" data-i18n="pricing.p2.tag">Most chosen</span>
+              </div>
+              <p data-i18n="pricing.p2.desc">
+                Everything in Essential plus advanced cybersecurity, MFA &amp; phishing defense, tested backups, and regular planning check-ins.
+              </p>
+              <div class="plan-meta">
+                <span data-i18n="pricing.custom2">Custom monthly quote · Built for 10–50 seats</span>
+              </div>
+            </div>
+
+            <p class="pricing-footnote" data-i18n="pricing.footnote">
+              Every plan starts with a straightforward walkthrough of what’s included — before you commit to anything.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="section-cta" id="contact">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-accent-stripe" aria-hidden="true"></div>
+          <div class="cta-glow" aria-hidden="true"></div>
+
+          <div class="cta-copy">
+            <span class="cta-eyebrow" data-i18n="final.eyebrow">Ready when you are</span>
+            <h2 data-i18n="final.title">Let’s talk about what your business needs from IT.</h2>
+            <p data-i18n="final.body">
+              Tell us about your team and setup in a relaxed 15-minute call. No technical jargon, no obligation — just clear answers.
+            </p>
+            <div class="cta-contact-row">
+              <span>hello@youritteam.ca</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span>(555) 014-8290</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span data-i18n="final.hours">Mon–Fri, 8:00 AM – 5:00 PM</span>
+            </div>
+          </div>
+
+          <div class="cta-buttons">
+            <button type="button" class="btn btn-white btn-lg" data-open-booking>
+              <span data-i18n="cta.book">Book a 15-minute call</span>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </button>
+            <a href="#pricing" class="btn btn-ghost-light btn-lg" data-i18n="cta.pricing">See pricing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand" aria-label="Your IT Team home">
+            <svg class="brand-mark" width="38" height="38" viewBox="0 0 38 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="38" height="38" rx="10" fill="#558BC3" fill-opacity="0.14" />
+              <path d="M11 13.5C11 11.567 12.567 10 14.5 10H23.5C25.433 10 27 11.567 27 13.5V19.5C27 23.6421 23.6421 27 19.5 27H18.5C14.3579 27 11 23.6421 11 19.5V13.5Z" fill="#558BC3" />
+              <path d="M16 18.2L18.4 20.6L22.8 15.8" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="28.5" cy="9.5" r="4.5" fill="#CA2128" stroke="#F5F8FC" stroke-width="2" />
+            </svg>
+            <span class="brand-wordmark">
+              <span class="brand-name" data-i18n="brand.name">Your IT Team</span>
+              <span class="brand-tagline" data-i18n="brand.tagline">Managed IT &amp; Security</span>
+            </span>
+          </a>
+          <p data-i18n="footer.desc">
+            Ongoing managed IT, cybersecurity, and Microsoft 365 support for small businesses with 10 to 50 employees.
+          </p>
+          <div class="footer-pill">
+            <span class="footer-pill-dot" aria-hidden="true"></span>
+            <span data-i18n="footer.badge">Bilingual support · 10–50 employees</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.colCompany">Company</h4>
+          <ul class="footer-links">
+            <li><a href="#services" data-i18n="nav.services">Services</a></li>
+            <li><a href="#pricing" data-i18n="nav.pricing">Pricing</a></li>
+            <li><a href="#about" data-i18n="nav.about">About</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.colServices">What we cover</h4>
+          <ul class="footer-links">
+            <li><a href="#services" data-i18n="services.card1.title">Day-to-day IT support</a></li>
+            <li><a href="#services" data-i18n="services.card2.title">Cybersecurity</a></li>
+            <li><a href="#services" data-i18n="services.card3.title">Microsoft 365</a></li>
+            <li><a href="#manufacturing" data-i18n="fit.item2">Manufacturing &amp; distribution</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-contact-col">
+          <h4 data-i18n="footer.colContact">Get in touch</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+              <a href="mailto:hello@youritteam.ca">hello@youritteam.ca</a>
+            </li>
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <a href="tel:5550148290">(555) 014-8290</a>
+            </li>
+            <li>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+              <span data-i18n="final.hours">Mon–Fri, 8:00 AM – 5:00 PM</span>
+            </li>
+          </ul>
+          <button type="button" class="footer-cta-link" data-open-booking>
+            <span data-i18n="cta.book">Book a 15-minute call</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-legal">
+          <span data-i18n="footer.copyright">© 2026 Your IT Team. All rights reserved.</span>
+          <span class="footer-sep" aria-hidden="true">·</span>
+          <a href="#top" data-i18n="footer.privacy">Privacy Policy</a>
+        </div>
+        <button type="button" class="footer-lang-pill" id="footer-lang-toggle" aria-label="Switch language">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M2 12h20"></path>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span data-i18n="footer.lang">Français</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Booking Modal (for realistic design preview) -->
+  <div class="modal-backdrop" id="booking-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+
+      <div id="booking-form-view">
+        <div class="eyebrow">
+          <span class="eyebrow-bar eyebrow-bar-red" aria-hidden="true"></span>
+          <span data-i18n="modal.eyebrow">Introductory call</span>
+        </div>
+        <h3 id="booking-modal-title" data-i18n="modal.title">Book a 15-minute call</h3>
+        <p class="modal-sub" data-i18n="modal.sub">
+          Tell us a bit about your business and pick a preferred time. No obligation or sales pressure.
+        </p>
+
+        <form id="booking-form" class="modal-form">
+          <div class="form-row">
+            <label>
+              <span data-i18n="modal.name">Your name</span>
+              <input type="text" required placeholder="Alex Tremblay" />
+            </label>
+            <label>
+              <span data-i18n="modal.company">Company &amp; team size</span>
+              <input type="text" required placeholder="Northside Logistics (24 people)" />
+            </label>
+          </div>
+          <label>
+            <span data-i18n="modal.email">Work email</span>
+            <input type="email" required placeholder="alex@company.ca" />
+          </label>
+          <div class="slot-group">
+            <span class="slot-label" data-i18n="modal.time">Preferred window</span>
+            <div class="slot-options">
+              <button type="button" class="slot-btn is-selected" data-i18n="modal.slot1">Morning (9–12)</button>
+              <button type="button" class="slot-btn" data-i18n="modal.slot2">Afternoon (1–4)</button>
+              <button type="button" class="slot-btn" data-i18n="modal.slot3">Either works</button>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block" data-i18n="modal.submit">
+            Request 15-minute call
+          </button>
+        </form>
+      </div>
+
+      <div id="booking-success-view" class="modal-success" hidden>
+        <div class="success-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+        </div>
+        <h3 data-i18n="modal.successTitle">Thanks — we’ll be in touch shortly.</h3>
+        <p data-i18n="modal.successBody">
+          This is an interactive mockup preview. On the live website, your call request would be confirmed immediately with a calendar invite.
+        </p>
+        <button type="button" class="btn btn-secondary" id="modal-done" data-i18n="modal.done">Back to homepage</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
